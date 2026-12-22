@@ -1,0 +1,4 @@
+module IdeCore {
+    header "IdeCore.h"
+    export *
+}

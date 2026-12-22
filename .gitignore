@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+Core/target/
+dist/
+.DS_Store
+xcuserdata/
+
+# Local development
+.codex/
+.env
+.env.*
+!.env.example
