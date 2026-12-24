@@ -35,3 +35,11 @@ SwiftUI and AppKit handle the workspace. Core Text shapes each line, Metal draws
 ```
 
 [Editor guide](Docs/Guide.md) · [Build and test options](Docs/Building.md) · [Architecture](Docs/Architecture.md) · [Benchmarks](Docs/Performance.md) · [Roadmap](Docs/Roadmap.md)
+
+---
+
+<p align="center">
+  <a href="Support/TACTIXEngineering.png">
+    <img src="Docs/Screenshots/company-credit.png" width="208" height="54" alt="TACTIX Engineering">
+  </a>
+</p>

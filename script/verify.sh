@@ -20,6 +20,7 @@ done
 [[ "$(plutil -extract CFBundleIdentifier raw "$PLIST")" == com.tactixengineering.forge ]]
 [[ "$(plutil -extract NSHumanReadableCopyright raw "$PLIST")" == *"TACTIX Engineering"* ]]
 [[ -s "$APP/Contents/Resources/$(plutil -extract CFBundleIconFile raw "$PLIST").icns" ]]
+cmp Support/TACTIXEngineering.png "$APP/Contents/Resources/TACTIXEngineering.png"
 [[ "$(plutil -extract LSMinimumSystemVersion raw "$APP/Contents/Info.plist")" == 27.0 ]]
 [[ "$(lipo -archs "$EXE")" == arm64 ]]
 xcrun vtool -show-build "$EXE" | grep -E '^[[:space:]]*minos 27\.0$'

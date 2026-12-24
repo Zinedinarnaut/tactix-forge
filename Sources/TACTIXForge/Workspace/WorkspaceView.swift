@@ -113,9 +113,9 @@ struct WelcomeView: View {
         HStack(spacing: 54) {
             VStack(spacing: 20) {
                 Image(nsImage: NSApp.applicationIconImage).resizable().frame(width: 112, height: 112)
-                VStack(spacing: 5) {
+                VStack(spacing: 10) {
                     Text(ProductIdentity.name).font(.system(size: 36, weight: .bold))
-                    Text(ProductIdentity.company).font(.callout).foregroundStyle(.secondary)
+                    CompanyWordmark().foregroundStyle(.secondary)
                 }
                 VStack(spacing: 10) {
                     ForEach([Action.folder, .file, .create]) { action in

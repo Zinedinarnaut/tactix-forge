@@ -191,6 +191,9 @@ struct TACTIXForgeCommands: Commands {
     }
 
     var body: some Commands {
+        CommandGroup(replacing: .appInfo) {
+            Button("About \(ProductIdentity.name)") { CompanyWordmark.showAboutPanel() }
+        }
         CommandGroup(replacing: .newItem) {
             command(.create)
             Button("New Window") { openWindow(id: "workspace") }

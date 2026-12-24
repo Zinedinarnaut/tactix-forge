@@ -45,7 +45,7 @@ if [[ -d "$BIN/SwiftTerm_SwiftTerm.bundle" ]]; then
 fi
 cp .build/checkouts/SwiftTerm/LICENSE "$BUNDLE/Contents/Resources/SwiftTerm-LICENSE.txt"
 cp Support/Info.plist "$BUNDLE/Contents/Info.plist"
-cp Support/TACTIXForge.icns "$BUNDLE/Contents/Resources/"
+cp Support/TACTIXForge.icns Support/TACTIXEngineering.png "$BUNDLE/Contents/Resources/"
 codesign --force --sign - "$BUNDLE"
 codesign --verify --deep --strict "$BUNDLE"
 [[ "$(lipo -archs "$BUNDLE/Contents/MacOS/$EXECUTABLE")" == arm64 ]]
