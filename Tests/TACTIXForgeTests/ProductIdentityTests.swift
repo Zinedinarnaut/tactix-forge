@@ -12,8 +12,10 @@ final class ProductIdentityTests: XCTestCase {
         }
         XCTAssertEqual(metadata["CFBundleIdentifier"] as? String, ProductIdentity.identifier)
         XCTAssertTrue(try XCTUnwrap(metadata["NSHumanReadableCopyright"] as? String).contains(ProductIdentity.company))
-        let icon = try XCTUnwrap(metadata["CFBundleIconFile"] as? String)
-        XCTAssertTrue(FileManager.default.fileExists(atPath: root.appendingPathComponent("Support/\(icon).icns").path))
+        let icon = try XCTUnwrap(metadata["CFBundleIconName"] as? String)
+        XCTAssertEqual(metadata["CFBundleIconFile"] as? String, icon)
+        let document = root.appendingPathComponent("Support/\(icon).icon/icon.json")
+        XCTAssertTrue(FileManager.default.fileExists(atPath: document.path))
     }
 
     func testPreferencesAreMigratedOnceWithoutOverwritingNewChoices() throws {

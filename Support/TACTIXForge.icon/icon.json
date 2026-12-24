@@ -1,0 +1,27 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "display-p3:0.20,0.64,1.00,1.00",
+      "display-p3:0.21,0.10,0.67,1.00"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Forge",
+      "layers": [
+        {
+          "image-name": "Forge.png",
+          "name": "Forge",
+          "position": {
+            "scale": 0.84,
+            "translation-in-points": [28, 10]
+          }
+        }
+      ],
+      "shadow": { "kind": "neutral", "opacity": 0.38 },
+      "specular": true,
+      "translucency": { "enabled": true, "value": 0.35 }
+    }
+  ],
+  "supported-platforms": { "squares": ["macOS"] }
+}

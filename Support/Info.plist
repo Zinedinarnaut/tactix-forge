@@ -7,6 +7,7 @@
   <key>CFBundleName</key><string>TACTIX Forge</string>
   <key>CFBundleDisplayName</key><string>TACTIX Forge</string>
   <key>CFBundleIconFile</key><string>TACTIXForge</string>
+  <key>CFBundleIconName</key><string>TACTIXForge</string>
   <key>NSHumanReadableCopyright</key><string>Copyright © 2026 TACTIX Engineering</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleShortVersionString</key><string>0.1</string>

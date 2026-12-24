@@ -20,6 +20,12 @@ Click any image to open the full-size PNG. For HDR, open the 10-bit HEIC files i
 
 [PNG · 2040 × 1470](https://raw.githubusercontent.com/Zinedinarnaut/tactix-forge/main/Docs/Screenshots/search.png) · [HDR HEIC](https://raw.githubusercontent.com/Zinedinarnaut/tactix-forge/main/Docs/Screenshots/search.heic)
 
+## About TACTIX Forge
+
+[![The Forge app icon and TACTIX Engineering wordmark in the macOS About window](about.png)](https://raw.githubusercontent.com/Zinedinarnaut/tactix-forge/main/Docs/Screenshots/about.png)
+
+[PNG · 568 × 506](https://raw.githubusercontent.com/Zinedinarnaut/tactix-forge/main/Docs/Screenshots/about.png) · [HDR HEIC](https://raw.githubusercontent.com/Zinedinarnaut/tactix-forge/main/Docs/Screenshots/about.heic)
+
 ## Meridian
 
 The [example app](../../Examples/Meridian) running on macOS. Its interface stays at standard brightness in both files.

@@ -45,7 +45,13 @@ if [[ -d "$BIN/SwiftTerm_SwiftTerm.bundle" ]]; then
 fi
 cp .build/checkouts/SwiftTerm/LICENSE "$BUNDLE/Contents/Resources/SwiftTerm-LICENSE.txt"
 cp Support/Info.plist "$BUNDLE/Contents/Info.plist"
-cp Support/TACTIXForge.icns Support/TACTIXEngineering.png "$BUNDLE/Contents/Resources/"
+cp Support/TACTIXEngineering.png "$BUNDLE/Contents/Resources/"
+# Build the layered system icon and standalone Finder sizes from the same artwork.
+ICON="$(plutil -extract CFBundleIconName raw Support/Info.plist)"
+xcrun actool "$PWD/Support/$ICON.icon" --compile "$BUNDLE/Contents/Resources" \
+  --platform macosx --target-device mac --minimum-deployment-target "$MIN_OS" \
+  --app-icon "$ICON" --standalone-icon-behavior all \
+  --output-partial-info-plist "$STAGE/Icon.plist" --output-format human-readable-text
 codesign --force --sign - "$BUNDLE"
 codesign --verify --deep --strict "$BUNDLE"
 [[ "$(lipo -archs "$BUNDLE/Contents/MacOS/$EXECUTABLE")" == arm64 ]]

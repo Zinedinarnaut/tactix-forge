@@ -8,6 +8,8 @@ Use a native arm64 shell, Xcode 27 and a Rust toolchain with Cargo. The app targ
 
 The script builds the Rust static library, links the Swift executable, copies the resources and signs `dist/TACTIX Forge.app` for local use. To work in Xcode, run the script once, then open `Package.swift`. Rerun it after changing the Rust code.
 
+To adjust the app icon, open [TACTIXForge.icon](../Support/TACTIXForge.icon) in Icon Composer. The build compiles the layered icon and the standalone `.icns` file from that document. The TACTIX Engineering wordmark is a separate asset.
+
 The bundle identifier is `com.tactixengineering.forge`. On first launch, the app imports previous editor settings, keyboard shortcuts, folder exclusions and recent projects without overwriting existing choices.
 
 | Command | Behavior |

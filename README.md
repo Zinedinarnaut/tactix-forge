@@ -1,4 +1,4 @@
-# TACTIX Forge
+# <img src="Docs/Forge.png" width="56" height="56" align="middle" alt=""> TACTIX Forge
 
 A native macOS IDE for Swift and Rust, built by TACTIX Engineering. Runs on Apple Silicon with macOS 27 or later.
 

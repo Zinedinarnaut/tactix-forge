@@ -19,7 +19,9 @@ for key in CFBundleName CFBundleDisplayName CFBundleExecutable; do
 done
 [[ "$(plutil -extract CFBundleIdentifier raw "$PLIST")" == com.tactixengineering.forge ]]
 [[ "$(plutil -extract NSHumanReadableCopyright raw "$PLIST")" == *"TACTIX Engineering"* ]]
-[[ -s "$APP/Contents/Resources/$(plutil -extract CFBundleIconFile raw "$PLIST").icns" ]]
+ICON="$(plutil -extract CFBundleIconName raw "$PLIST")"
+[[ "$(plutil -extract CFBundleIconFile raw "$PLIST")" == "$ICON" ]]
+[[ -s "$APP/Contents/Resources/Assets.car" && -s "$APP/Contents/Resources/$ICON.icns" ]]
 cmp Support/TACTIXEngineering.png "$APP/Contents/Resources/TACTIXEngineering.png"
 [[ "$(plutil -extract LSMinimumSystemVersion raw "$APP/Contents/Info.plist")" == 27.0 ]]
 [[ "$(lipo -archs "$EXE")" == arm64 ]]
